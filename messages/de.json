@@ -1,0 +1,105 @@
+{
+  "common": {
+    "back": "Zurück zur Übersicht",
+    "view": "Anschauen",
+    "loading": "Lädt …"
+  },
+  "nav": {
+    "logout": "Abmelden",
+    "openMenu": "Menü öffnen",
+    "language": "Sprache wechseln",
+    "homeAria": "GEBHARDT — Startseite"
+  },
+  "login": {
+    "metaTitle": "Anmelden — Apartment Booking",
+    "title": "Willkommen zurück",
+    "subtitle": "Anmelden mit deiner GEBHARDT-E-Mail.",
+    "emailLabel": "E-Mail",
+    "emailPlaceholder": "name@gebhardt-group.com",
+    "passwordLabel": "Passwort",
+    "passwordPlaceholder": "••••••••",
+    "submit": "Anmelden",
+    "submitting": "Anmelden …",
+    "help": "Probleme beim Anmelden? Antje vom Empfang hilft.",
+    "errors": {
+      "empty": "Bitte E-Mail und Passwort eingeben.",
+      "invalid": "E-Mail oder Passwort stimmt nicht."
+    }
+  },
+  "welcome": {
+    "morning": "Guten Morgen",
+    "midday": "Hallo",
+    "evening": "Guten Abend",
+    "night": "Gute Nacht"
+  },
+  "funFact": {
+    "title": "Tipp des Moments",
+    "next": "Nächsten Tipp anzeigen",
+    "facts": [
+      "Der Bäcker ums Eck hat morgens ab 6 Uhr frische Brezeln. Pro-Tipp vom Empfang.",
+      "Im Sommer lohnt ein Abstecher zum Kraichbach — direkt um die Ecke, ruhig, schattig.",
+      "Bett machen beim Auszug spart der Reinigung zehn Minuten. Die danken's mit einem Lächeln.",
+      "Die Wohnung neben der Kirche hat die beste Morgensonne. Nicht weitererzählen.",
+      "Wer den Kaffee alle trinkt, füllt ihn auch nach. Unwritten rule.",
+      "Bus Linie 717 fährt alle 20 Minuten zum Werk — Haltestelle direkt vor der Tür."
+    ]
+  },
+  "home": {
+    "preheading": "Verfügbare Wohnungen",
+    "title": "Such dir ein Zuhause auf Zeit",
+    "description": "Drei Wohnungen in Sinsheim, möbliert und einzugsbereit. Wähle eine aus, schau dir die Details an und reserviere deinen Zeitraum.",
+    "emptyTitle": "Noch keine Wohnungen",
+    "emptyDescription": "Sobald die ersten Wohnungen freigegeben sind, erscheinen sie hier. Schau in ein paar Minuten nochmal vorbei."
+  },
+  "apartment": {
+    "maxOccupancy": "bis {count} Personen",
+    "noPhoto": "Kein Bild",
+    "aboutTitle": "Über die Wohnung",
+    "amenitiesTitle": "Was du hast",
+    "rulesTitle": "Hausordnung",
+    "rulesIntro": "Die Hausordnung wird mit der Buchungsbestätigung als PDF versendet. Wichtigste Punkte:",
+    "rulesList": [
+      "Schlüsselübergabe und -rückgabe am Empfang",
+      "Check-in ab 15:00, Check-out bis 11:00",
+      "Bett bitte vor der Abreise abziehen",
+      "Nichtraucher-Wohnung, keine Haustiere",
+      "Bei Schäden bitte Antje informieren"
+    ],
+    "rulesPlaceholder": "Platzhalter — finaler Text folgt von Marco/Antje."
+  },
+  "amenity": {
+    "wifi": "WLAN",
+    "kitchen": "Küche",
+    "washing_machine": "Waschmaschine",
+    "parking": "Parkplatz",
+    "tv": "Fernseher",
+    "workspace": "Arbeitsplatz",
+    "nonsmoking": "Nichtraucher",
+    "accessible": "Barrierefrei",
+    "empty": "Keine Ausstattungs-Angaben hinterlegt."
+  },
+  "status": {
+    "available": "Verfügbar",
+    "occupied": "Belegt",
+    "maintenance": "Wartung",
+    "pending": "Ausstehend",
+    "approved": "Bestätigt",
+    "rejected": "Abgelehnt",
+    "cancelled": "Storniert",
+    "completed": "Abgeschlossen"
+  },
+  "booking": {
+    "preTitle": "Buchen",
+    "title": "Wann kommst du an?",
+    "occupiedHint": "Diese Wohnung ist gerade belegt. Du kannst trotzdem für einen späteren Zeitraum reservieren.",
+    "arrivalLabel": "Anreise",
+    "departureLabel": "Abreise",
+    "selectHint": "Wähle einen Zeitraum im Kalender.",
+    "nightsCount": "{count, plural, one {# Nacht} other {# Nächte}} in {apartment}",
+    "notesLabel": "Notizen (optional)",
+    "notesPlaceholder": "z. B. Anlass des Aufenthalts",
+    "submit": "Reservieren",
+    "submitDisabledTitle": "Reservierung wird im nächsten Schritt aktiviert",
+    "footer": "Nach Bestätigung erhältst du eine Mail mit der Hausordnung."
+  }
+}

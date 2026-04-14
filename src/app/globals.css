@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/*
+ * GEBHARDT Design System — "Zuhause"-Variante
+ * Warmer palette, cozy feel, still professional.
+ */
+
+@theme {
+  /* Brand */
+  --color-brand-red: #e10019;
+  --color-brand-red-hover: #b80015;
+  --color-brand-dark: #3a332e; /* warm charcoal instead of cold slate */
+
+  /* Warm neutrals — "paper & wood" feeling */
+  --color-cream-50: #faf7f2;
+  --color-cream-100: #f4ede2;
+  --color-cream-200: #eadfcd;
+  --color-cream-300: #d8c7ae;
+
+  /* Warm accents */
+  --color-terracotta: #c66a4a;
+  --color-sage: #7a9a7e;
+  --color-honey: #e0a94a;
+
+  /* Fonts */
+  --font-sans:
+    var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display:
+    var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
+
+  /* Radii */
+  --radius-card: 1.5rem;
+  --radius-card-lg: 1.75rem;
+
+  /* Soft shadows (warm, subtle) */
+  --shadow-cozy: 0 1px 2px 0 rgb(120 90 60 / 0.04),
+    0 8px 24px -12px rgb(120 90 60 / 0.12);
+  --shadow-cozy-lg: 0 2px 4px 0 rgb(120 90 60 / 0.05),
+    0 16px 40px -16px rgb(120 90 60 / 0.18);
+}
+
+:root {
+  --background: #faf7f2; /* cream-50 */
+  --foreground: #1c1917; /* stone-900 */
+}
+
+body {
+  background:
+    radial-gradient(
+      ellipse at top,
+      rgba(255, 245, 228, 0.6) 0%,
+      transparent 50%
+    ),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utility class to use the display serif */
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+
+/* Subtle card hover — a tiny lift, like touching something soft */
+.card-hover {
+  transition:
+    transform 200ms cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-cozy-lg);
+}

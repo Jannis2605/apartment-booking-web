@@ -1,0 +1,105 @@
+{
+  "common": {
+    "back": "Back to overview",
+    "view": "View",
+    "loading": "Loading …"
+  },
+  "nav": {
+    "logout": "Sign out",
+    "openMenu": "Open menu",
+    "language": "Change language",
+    "homeAria": "GEBHARDT — Home"
+  },
+  "login": {
+    "metaTitle": "Sign in — Apartment Booking",
+    "title": "Welcome back",
+    "subtitle": "Sign in with your GEBHARDT email.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "name@gebhardt-group.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••",
+    "submit": "Sign in",
+    "submitting": "Signing in …",
+    "help": "Trouble signing in? Antje at reception will help.",
+    "errors": {
+      "empty": "Please enter both email and password.",
+      "invalid": "Email or password is incorrect."
+    }
+  },
+  "welcome": {
+    "morning": "Good morning",
+    "midday": "Hello",
+    "evening": "Good evening",
+    "night": "Good night"
+  },
+  "funFact": {
+    "title": "Tip of the moment",
+    "next": "Show next tip",
+    "facts": [
+      "The bakery around the corner has fresh pretzels from 6 a.m. Pro tip from reception.",
+      "In summer, walk over to the Kraichbach — right around the corner, quiet and shady.",
+      "Making the bed before you leave saves the cleaning crew ten minutes. They thank you with a smile.",
+      "The apartment next to the church gets the best morning sun. Don't tell anyone.",
+      "If you finish the coffee, refill it. Unwritten rule.",
+      "Bus line 717 runs to the plant every 20 minutes — stop right outside the door."
+    ]
+  },
+  "home": {
+    "preheading": "Available apartments",
+    "title": "Find a home for a while",
+    "description": "Three apartments in Sinsheim, furnished and ready to move in. Pick one, look at the details, and reserve your stay.",
+    "emptyTitle": "No apartments yet",
+    "emptyDescription": "As soon as the first apartments are released, they'll show up here. Check back in a few minutes."
+  },
+  "apartment": {
+    "maxOccupancy": "up to {count} guests",
+    "noPhoto": "No photo",
+    "aboutTitle": "About this apartment",
+    "amenitiesTitle": "What's included",
+    "rulesTitle": "House rules",
+    "rulesIntro": "The full house rules are sent as a PDF with your booking confirmation. Highlights:",
+    "rulesList": [
+      "Key handover and return at reception",
+      "Check-in from 3:00 p.m., check-out by 11:00 a.m.",
+      "Please strip the bed before you leave",
+      "Non-smoking apartment, no pets",
+      "Report any damage to Antje"
+    ],
+    "rulesPlaceholder": "Placeholder — final text will be provided by Marco/Antje."
+  },
+  "amenity": {
+    "wifi": "Wi-Fi",
+    "kitchen": "Kitchen",
+    "washing_machine": "Washing machine",
+    "parking": "Parking",
+    "tv": "TV",
+    "workspace": "Workspace",
+    "nonsmoking": "Non-smoking",
+    "accessible": "Accessible",
+    "empty": "No amenities listed."
+  },
+  "status": {
+    "available": "Available",
+    "occupied": "Occupied",
+    "maintenance": "Maintenance",
+    "pending": "Pending",
+    "approved": "Confirmed",
+    "rejected": "Declined",
+    "cancelled": "Cancelled",
+    "completed": "Completed"
+  },
+  "booking": {
+    "preTitle": "Book",
+    "title": "When do you arrive?",
+    "occupiedHint": "This apartment is currently occupied. You can still reserve it for a later date range.",
+    "arrivalLabel": "Check-in",
+    "departureLabel": "Check-out",
+    "selectHint": "Pick a date range in the calendar.",
+    "nightsCount": "{count, plural, one {# night} other {# nights}} in {apartment}",
+    "notesLabel": "Notes (optional)",
+    "notesPlaceholder": "e.g. purpose of the stay",
+    "submit": "Reserve",
+    "submitDisabledTitle": "Reservation is enabled in the next step",
+    "footer": "After confirmation you will receive an email with the house rules."
+  }
+}
